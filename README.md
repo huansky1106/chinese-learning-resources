@@ -10,7 +10,7 @@ Free-first Chinese learning resources, organised by what you want to do. Every e
 
 - [Characters](#characters) · 8
 - [Dictionaries](#dictionaries) · 7
-- [HSK](#hsk) · 3
+- [HSK](#hsk) · 4
 - [Grammar](#grammar) · 3
 - [Reading](#reading) · 5
 - [Listening](#listening) · 7
@@ -53,6 +53,7 @@ Prepare for HSK 2.0 or the new HSK 3.0.
 - [Chinese Test (official)](https://www.chinesetest.cn/) — Official HSK test site with level descriptions, test dates, sample papers and score lookup. <sub>Free · Login for some features · All levels · Web</sub>
 - [Complete HSK Vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) — HSK 1-6 vocabulary in JSON, CSV, SQL and other formats for building your own tools. <sub>Free · No login · All levels · Data / Web</sub>
 - [HSK 3.0 Anki Decks](https://github.com/krmanik/HSK-3.0) — HSK 3.0 vocabulary and character decks for Anki. <sub>Free · No login · All levels · Anki / Web</sub>
+- [HSKTest](https://www.hsktest.online/diagnostic/hsk-2) — Unofficial HSK 2 reading practice with 20 questions, answer explanations and seven-day progress saved in this browser, without an account or an official score. <sub>Free · No login · Beginner · Web</sub>
 
 ## Grammar
 

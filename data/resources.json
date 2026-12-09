@@ -573,6 +573,21 @@
       "login": "partial",
       "levels": ["beginner", "intermediate", "advanced"],
       "platforms": ["web"]
+    },
+    {
+      "id": "hsktest-hsk2-reading",
+      "name": "HSKTest",
+      "url": "https://www.hsktest.online/diagnostic/hsk-2",
+      "description": "Unofficial HSK 2 reading practice with 20 questions, answer explanations and seven-day progress saved in this browser, without an account or an official score.",
+      "goal": "hsk",
+      "pricing": "free",
+      "login": "none",
+      "levels": [
+        "beginner"
+      ],
+      "platforms": [
+        "web"
+      ]
     }
   ]
 }

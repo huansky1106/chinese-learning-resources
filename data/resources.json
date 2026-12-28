@@ -289,6 +289,17 @@
       "platforms": ["web"]
     },
     {
+      "id": "one-tone-off",
+      "name": "One Tone Off",
+      "url": "https://zigrove.com/learn/one-tone-off.html",
+      "description": "Listen to three Mandarin word pairs and replay the synthetic audio to hear how a change of tone turns soup (汤) into sugar (糖).",
+      "goal": "listening",
+      "pricing": "free",
+      "login": "none",
+      "levels": ["beginner"],
+      "platforms": ["web"]
+    },
+    {
       "id": "teatime-chinese",
       "name": "TeaTime Chinese 茶歇中文",
       "url": "https://teatimechinese.com/",

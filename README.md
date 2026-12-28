@@ -13,7 +13,7 @@ Free-first Chinese learning resources, organised by what you want to do. Every e
 - [HSK](#hsk) · 3
 - [Grammar](#grammar) · 3
 - [Reading](#reading) · 5
-- [Listening](#listening) · 7
+- [Listening](#listening) · 8
 - [Speaking](#speaking) · 3
 - [Video](#video) · 2
 - [Flashcards](#flashcards) · 2
@@ -82,6 +82,7 @@ Train your ear with comprehensible input.
 - [Comprehensible Chinese](https://www.youtube.com/@ComprehensibleChinese) — Beginner-friendly videos using gestures, pictures and slow speech. <sub>Free · No login · Beginner–Intermediate · YouTube</sub>
 - [Lazy Chinese](https://www.youtube.com/@LazyChinese) — Comprehensible-input videos and podcasts for intermediate learners. <sub>Free · No login · Intermediate · YouTube / Podcast</sub>
 - [Mandarin Corner](https://www.youtube.com/@MandarinCorner) — Conversations, interviews and street interviews with subtitles. <sub>Free · No login · Intermediate–Advanced · YouTube</sub>
+- [One Tone Off](https://zigrove.com/learn/one-tone-off.html) — Listen to three Mandarin word pairs and replay the synthetic audio to hear how a change of tone turns soup (汤) into sugar (糖). <sub>Free · No login · Beginner · Web</sub>
 - [TeaTime Chinese 茶歇中文](https://teatimechinese.com/) — Slow, clear monologues on language, culture and current affairs, with transcripts. <sub>Free · No login · Intermediate · Web / Podcast</sub>
 
 ## Speaking
